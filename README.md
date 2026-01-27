@@ -1,5 +1,11 @@
 # API-Documentation-Content-Sentiment-Analyzer
-Examples of Content Sentiment Analyzer API Documentation using Scalar: https://britmeredith.github.io/API-Documentation-Scalar/
+This is an example of Content Sentiment Analyzer API Documentation using Scalar: https://britmeredith.github.io/API-Documentation-Scalar/
 
-Review my Redocly API documentation example:
+Review my Redocly version of Content Sentiment Analyzer API documentation example:
 https://britmeredith.github.io/API-Documentation/
+
+Review my Secure Vault API documentation:
+https://britmeredith.github.io/API-Documentation-Secure-Vault/
+
+Review my Legacy Bookstore API documentation:
+https://britmeredith.github.io/API-Documentation-Legacy-Bookstore/
